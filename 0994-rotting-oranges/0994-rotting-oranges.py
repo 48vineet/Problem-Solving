@@ -6,19 +6,15 @@ class Solution:
         rows = len(grid)
         cols = len(grid[0])
         grid_copy = deepcopy(grid)
-
         fresh_cnt = 0
         queue = deque()
-
         for r in range(rows):
             for c in range(cols):
                 if grid_copy[r][c] == 2:
                     queue.append((r, c))
                 elif grid_copy[r][c] == 1:
-                    fresh_cnt += 1
-                    
+                    fresh_cnt += 1 
         minutes = 0
-        
         while len(queue) != 0 and fresh_cnt > 0:
             minutes += 1
             total_rotten = len(queue)
@@ -33,8 +29,6 @@ class Solution:
                     fresh_cnt -= 1
                     grid_copy[new_i][new_j] = 2
                     queue.append((new_i, new_j))
-                    
-                    
         if fresh_cnt > 0:
             return -1
         return minutes
