@@ -3,9 +3,11 @@ from collections import deque
 
 class Solution:
     def orangesRotting(self, grid: List[List[int]]) -> int:
-        rows = len(grid)
-        cols = len(grid[0])
+        rows = len(grid)     
+        cols = len(grid[0]) 
+
         grid_copy = deepcopy(grid)
+        
         fresh_cnt = 0
         queue = deque()
         for r in range(rows):
