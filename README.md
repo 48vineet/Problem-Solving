@@ -40,6 +40,7 @@ This repository is a personal collection of problem-solving exercises using Java
 | [0455-assign-cookies](https://github.com/48vineet/Problem-Solving/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/48vineet/Problem-Solving/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/48vineet/Problem-Solving/tree/master/0503-next-greater-element-ii) |
+| [0542-01-matrix](https://github.com/48vineet/Problem-Solving/tree/master/0542-01-matrix) |
 | [0605-can-place-flowers](https://github.com/48vineet/Problem-Solving/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/48vineet/Problem-Solving/tree/master/0628-maximum-product-of-three-numbers) |
 | [0682-baseball-game](https://github.com/48vineet/Problem-Solving/tree/master/0682-baseball-game) |
@@ -262,6 +263,7 @@ This repository is a personal collection of problem-solving exercises using Java
 | [0045-jump-game-ii](https://github.com/48vineet/Problem-Solving/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/48vineet/Problem-Solving/tree/master/0055-jump-game) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/48vineet/Problem-Solving/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0542-01-matrix](https://github.com/48vineet/Problem-Solving/tree/master/0542-01-matrix) |
 | [0877-stone-game](https://github.com/48vineet/Problem-Solving/tree/master/0877-stone-game) |
 ## Game Theory
 |  |
@@ -360,6 +362,7 @@ This repository is a personal collection of problem-solving exercises using Java
 | [0104-maximum-depth-of-binary-tree](https://github.com/48vineet/Problem-Solving/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/48vineet/Problem-Solving/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/48vineet/Problem-Solving/tree/master/0112-path-sum) |
+| [0542-01-matrix](https://github.com/48vineet/Problem-Solving/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/48vineet/Problem-Solving/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/48vineet/Problem-Solving/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/48vineet/Problem-Solving/tree/master/1971-find-if-path-exists-in-graph) |
@@ -398,6 +401,7 @@ This repository is a personal collection of problem-solving exercises using Java
 ## Matrix
 |  |
 | ------- |
+| [0542-01-matrix](https://github.com/48vineet/Problem-Solving/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/48vineet/Problem-Solving/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/48vineet/Problem-Solving/tree/master/0994-rotting-oranges) |
 ## Union-Find
