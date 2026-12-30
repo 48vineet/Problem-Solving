@@ -309,6 +309,7 @@ This repository is a personal collection of problem-solving exercises using Java
 | [0112-path-sum](https://github.com/48vineet/Problem-Solving/tree/master/0112-path-sum) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/48vineet/Problem-Solving/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/48vineet/Problem-Solving/tree/master/0144-binary-tree-preorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/48vineet/Problem-Solving/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/48vineet/Problem-Solving/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/48vineet/Problem-Solving/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/48vineet/Problem-Solving/tree/master/0450-delete-node-in-a-bst) |
@@ -328,6 +329,7 @@ This repository is a personal collection of problem-solving exercises using Java
 | [0124-binary-tree-maximum-path-sum](https://github.com/48vineet/Problem-Solving/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0130-surrounded-regions](https://github.com/48vineet/Problem-Solving/tree/master/0130-surrounded-regions) |
 | [0144-binary-tree-preorder-traversal](https://github.com/48vineet/Problem-Solving/tree/master/0144-binary-tree-preorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/48vineet/Problem-Solving/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/48vineet/Problem-Solving/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/48vineet/Problem-Solving/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/48vineet/Problem-Solving/tree/master/0543-diameter-of-binary-tree) |
@@ -345,6 +347,7 @@ This repository is a personal collection of problem-solving exercises using Java
 | [0112-path-sum](https://github.com/48vineet/Problem-Solving/tree/master/0112-path-sum) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/48vineet/Problem-Solving/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/48vineet/Problem-Solving/tree/master/0144-binary-tree-preorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/48vineet/Problem-Solving/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/48vineet/Problem-Solving/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/48vineet/Problem-Solving/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/48vineet/Problem-Solving/tree/master/0450-delete-node-in-a-bst) |
@@ -365,6 +368,7 @@ This repository is a personal collection of problem-solving exercises using Java
 | [0111-minimum-depth-of-binary-tree](https://github.com/48vineet/Problem-Solving/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/48vineet/Problem-Solving/tree/master/0112-path-sum) |
 | [0130-surrounded-regions](https://github.com/48vineet/Problem-Solving/tree/master/0130-surrounded-regions) |
+| [0226-invert-binary-tree](https://github.com/48vineet/Problem-Solving/tree/master/0226-invert-binary-tree) |
 | [0542-01-matrix](https://github.com/48vineet/Problem-Solving/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/48vineet/Problem-Solving/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/48vineet/Problem-Solving/tree/master/0994-rotting-oranges) |
