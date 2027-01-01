@@ -183,6 +183,7 @@ This repository is a personal collection of problem-solving exercises using Java
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/48vineet/Problem-Solving/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/48vineet/Problem-Solving/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/48vineet/Problem-Solving/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0400-nth-digit](https://github.com/48vineet/Problem-Solving/tree/master/0400-nth-digit) |
@@ -422,4 +423,8 @@ This repository is a personal collection of problem-solving exercises using Java
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/48vineet/Problem-Solving/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/48vineet/Problem-Solving/tree/master/1971-find-if-path-exists-in-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/48vineet/Problem-Solving/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
